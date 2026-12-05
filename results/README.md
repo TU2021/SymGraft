@@ -7,7 +7,8 @@ Each folder contains the paper table (`table.csv`) and its underlying scores (`t
 | [Table II - LSR-Synth](<Table II - LSR-Synth/table.csv>) | LSR-Synth, 129 tasks per method and backbone. Parentheses give the count of tasks with every point correct. |
 | [Table III - Four Scientific Modeling Cases](<Table III - Four Scientific Modeling Cases/table.csv>) | Four scientific cases with Qwen3.5-9B, five seeds each. Cells give mean accuracy and sample standard deviation. |
 | [Table IV - LSR-Synth Ablation Study](<Table IV - LSR-Synth Ablation Study/table.csv>) | LSR-Synth ablations and fitting controls. Columns give the two ID point accuracies and the median task NMSE. |
-| [Table S3 - LSR-Synth Non-LLM Solvers](<Table S3 - LSR-Synth Non-LLM Solvers/table.csv>) | PySR, LAS-GP and the two SymGraft backbones on LSR-Synth. |
+| [Table V - Final Equation Alignment](<Table V - Final Equation Alignment/README.md>) | Final equations from nine methods and two backbones on all 129 LSR-Synth tasks, with a standalone reproduction script. |
+| [Table S2 - LSR-Synth Non-LLM Solvers](<Table S2 - LSR-Synth Non-LLM Solvers/table.csv>) | PySR, LAS-GP and the two SymGraft backbones on LSR-Synth. |
 
 For targets with absolute magnitude at most 1e-8, a point passes when the absolute prediction error is at most 1e-9. Other points use relative error strictly below the stated threshold.
 

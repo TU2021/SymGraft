@@ -48,6 +48,7 @@ Each table directory contains `table.csv` for the displayed values and `task_sco
 | [II · LSR-Synth](<results/Table II - LSR-Synth/>) | Overall and domain-level accuracy across 129 tasks |
 | [III · Four scientific modeling cases](<results/Table III - Four Scientific Modeling Cases/>) | ID and OOD accuracy across five search seeds per case |
 | [IV · LSR-Synth ablation study](<results/Table IV - LSR-Synth Ablation Study/>) | Component and fitting ablations on both backbones |
-| [S3 · Non-LLM solvers](<results/Table S3 - LSR-Synth Non-LLM Solvers/>) | PySR and LAS-GP alongside both SymGraft backbones |
+| [V · Final equation alignment](<results/Table V - Final Equation Alignment/>) | Numerical agreement, term recovery and expression size on all 129 LSR-Synth tasks |
+| [S2 · Non-LLM solvers](<results/Table S2 - LSR-Synth Non-LLM Solvers/>) | PySR and LAS-GP alongside both SymGraft backbones |
 
 The [scoring code](results/score_predictions.py) computes point-wise accuracy and NMSE from predictions.

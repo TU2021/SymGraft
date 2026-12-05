@@ -13,7 +13,7 @@ The corresponding paper settings are in [`configs/paper.json`](../configs/paper.
 | Target noise | [`noise/launch_experiment.py`](noise/launch_experiment.py), with per-method dispatch under `noise/` |
 | SymGraft with original BFGS | [Paper driver, runnable example and launch instructions](ablation/original-bfgs/README.md) |
 | IGSR with mixed fitting | [`igsr-mixed/controller.py`](igsr-mixed/controller.py) and [IGSR adapter](../baselines/igsr/synth/igsr_mixed.py) |
-| PySR and LAS-GP (Table S3) | [`table2-classic/`](table2-classic/) |
+| PySR and LAS-GP (Table S2) | [`table2-classic/`](table2-classic/) |
 
 ## Table IV
 

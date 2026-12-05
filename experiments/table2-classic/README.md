@@ -1,6 +1,6 @@
 # Classical SR runs
 
-Table S3 uses the seed-42 row from the SR-Scientist-configured PySR campaign below and the seed-42 LAS-GP run. The original PySR preset is a separate comparison.
+Table S2 uses the seed-42 row from the SR-Scientist-configured PySR campaign below and the seed-42 LAS-GP run. The original PySR preset is a separate comparison.
 
 These runs use the 129 LSR-Synth tasks in data/benchmarks/LSR-Synth, seed 42, one CPU worker per fit, and the existing results/score_predictions.py scorer. The first column of each points array is the target. Only train.npz is passed to fit. The same fitted model supplies test and ood_test predictions.
 
