@@ -1,0 +1,19 @@
+backbone,method,acc_0_01_pct,acc_0_001_pct,median_nmse
+Qwen3-Coder-30B-A3B-Instruct,SymGraft,90.86,78.67,1.65e-11
+Qwen3-Coder-30B-A3B-Instruct,w/o proposal and composition,78.81,63.55,1.06e-08
+Qwen3-Coder-30B-A3B-Instruct,w/o cross-round archive,86.87,75.35,5.56e-11
+Qwen3-Coder-30B-A3B-Instruct,w/ marginal target screening,83.40,66.68,1.24e-08
+Qwen3-Coder-30B-A3B-Instruct,w/o component adaptation,87.24,70.54,2.84e-09
+Qwen3-Coder-30B-A3B-Instruct,w/o independent exploration,87.92,74.53,1.61e-10
+Qwen3-Coder-30B-A3B-Instruct,w/ original BFGS,81.82,62.74,3.10e-08
+Qwen3-Coder-30B-A3B-Instruct,IGSR,75.89,55.56,5.49e-07
+Qwen3-Coder-30B-A3B-Instruct,IGSR + mixed fitting,78.29,63.48,3.64e-08
+Qwen3.5-9B,SymGraft,93.85,85.78,6.79e-13
+Qwen3.5-9B,w/o proposal and composition,87.04,75.20,2.85e-12
+Qwen3.5-9B,w/o cross-round archive,91.25,81.27,1.53e-12
+Qwen3.5-9B,w/ marginal target screening,86.54,74.25,4.98e-11
+Qwen3.5-9B,w/o component adaptation,92.89,84.49,8.39e-12
+Qwen3.5-9B,w/o independent exploration,92.82,82.45,4.19e-12
+Qwen3.5-9B,w/ original BFGS,86.57,70.41,7.04e-09
+Qwen3.5-9B,IGSR,83.44,66.78,5.09e-09
+Qwen3.5-9B,IGSR + mixed fitting,86.42,73.99,7.25e-10

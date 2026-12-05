@@ -1,0 +1,2 @@
+- name: sr_tool_agent
+  _target_: s1sr.agent_loop.SRToolAgentLoop

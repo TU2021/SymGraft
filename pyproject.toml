@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "s1-sr"
+version = "0.1.0"
+description = "Multi-turn tool-use GRPO for scientific symbolic regression"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pyarrow", "sympy", "pyyaml"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

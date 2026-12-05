@@ -1,0 +1,18 @@
+{
+  "max_assistant_turns": 25,
+  "max_completion_tokens": 8192,
+  "max_model_len": 262144,
+  "temperature": 0.7,
+  "top_p": 0.8,
+  "n": 1,
+  "enable_thinking": false,
+  "training_updates": 0,
+  "tool_runtime": "project_existing",
+  "termination": "execute_final_tools_then_end",
+  "max_seconds": 3600,
+  "top_k": 20,
+  "min_p": 0.0,
+  "presence_penalty": 1.5,
+  "repetition_penalty": 1.0,
+  "final_submission": true
+}

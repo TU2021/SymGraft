@@ -1,0 +1,31 @@
+tools:
+- class_name: s1sr.tools_compact.CompactEquationEvaluator
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: equation_evaluator
+      description: Accepts a mathematical equation as a Python function string, optimizes its parameters to fit a dataset using the BFGS method, and returns performance metrics (MSE, NMSE, MAPE) to evaluate its goodness of fit.
+      parameters:
+        type: object
+        properties:
+          equation:
+            type: string
+            description: The equation to evaluate, provided as a complete Python function string.
+        required: [equation]
+- class_name: s1sr.tools_compact.CompactDataAnalyzer
+  config:
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: data_analyzer
+      description: Executes Python code for data analysis and exploration on a given dataset to inspect for relationships or anomalies. This tool does not support data visualization or plotting libraries like Matplotlib.
+      parameters:
+        type: object
+        properties:
+          code:
+            type: string
+            description: The Python code snippet for data analysis to execute.
+        required: [code]

@@ -1,0 +1,67 @@
+tools:
+- class_name: verl.tools.gr_shape_tool.GRShapeTool
+  config: &id001
+    scientific_run: runs/R1-Qwen35-9B-SRScientist-GRshape16x8-g2g3-20261101
+    cpu_python: envs/g-feature/bin/python
+    type: native
+  tool_schema:
+    type: function
+    function:
+      name: gr_shape
+      description: 'FIRST action only: propose zero to four executable nonlinear features.
+        This runs the original PySR+shape+sparse numerical composition once and returns
+        visible-fit candidate equations. Call exactly once, then refine with other
+        tools.'
+      parameters:
+        type: object
+        properties:
+          features:
+            type: array
+            maxItems: 4
+            items:
+              type: object
+              properties:
+                expression:
+                  type: string
+                initial_parameters:
+                  type: array
+                  items:
+                    type: number
+                motivation:
+                  type: string
+              required:
+              - expression
+              - initial_parameters
+        required:
+        - features
+- class_name: verl.tools.gr_shape_tool.GRShapeEquationTool
+  config: *id001
+  tool_schema:
+    type: function
+    function:
+      name: equation_evaluator
+      description: Evaluate a complete Python equation function and optimize its numeric
+        parameters on the visible fit dataset using the original G-R+shape fitter.
+        Only after gr_shape.
+      parameters:
+        type: object
+        properties:
+          equation:
+            type: string
+        required:
+        - equation
+- class_name: verl.tools.gr_shape_tool.GRShapeAnalyzerTool
+  config: *id001
+  tool_schema:
+    type: function
+    function:
+      name: data_analyzer
+      description: Analyze the visible training dataset using Python; only after gr_shape.
+        No test/reward data is exposed.
+      parameters:
+        type: object
+        properties:
+          code:
+            type: string
+        required:
+        - code

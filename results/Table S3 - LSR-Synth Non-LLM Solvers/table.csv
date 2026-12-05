@@ -1,0 +1,5 @@
+backbone,method,Chemistry_ID_acc_0.01_pct (all_points_tasks),Chemistry_ID_acc_0.001_pct (all_points_tasks),Material_ID_acc_0.01_pct (all_points_tasks),Material_ID_acc_0.001_pct (all_points_tasks),Physics_ID_acc_0.01_pct (all_points_tasks),Physics_ID_acc_0.001_pct (all_points_tasks),Biology_ID_acc_0.01_pct (all_points_tasks),Biology_ID_acc_0.001_pct (all_points_tasks),ID Overall_acc_0.01_pct (all_points_tasks),ID Overall_acc_0.001_pct (all_points_tasks),OOD Overall_acc_0.01_pct (all_points_tasks),OOD Overall_acc_0.001_pct (all_points_tasks)
+Non-LLM solvers,PySR,62.4 (3),30.5 (2),90.4 (7),66.2 (3),41.7 (5),20.1 (5),38.8 (1),20.3 (1),56.4 (16),32.0 (11),45.7 (38),30.5 (25)
+Non-LLM solvers,LAS-GP,95.6 (14),74.8 (4),98.5 (10),93.3 (2),44.7 (0),15.7 (0),81.2 (3),59.5 (1),76.1 (27),55.4 (7),55.0 (42),34.2 (22)
+Qwen3-Coder-30B-A3B-Instruct,SymGraft (Coder-30B),98.6 (20),87.8 (12),99.2 (18),96.4 (16),76.3 (12),54.1 (10),97.4 (12),91.5 (7),90.9 (62),78.7 (45),83.7 (77),68.6 (54)
+Qwen3.5-9B,SymGraft (Qwen3.5-9B),99.6 (22),94.4 (17),90.0 (20),87.0 (17),89.0 (25),74.0 (19),98.1 (10),93.2 (6),93.8 (77),85.8 (59),88.1 (85),77.2 (65)

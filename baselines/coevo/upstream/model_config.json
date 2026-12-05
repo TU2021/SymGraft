@@ -1,0 +1,7 @@
+{
+  "host": "localhost",
+  "key": "",
+  "model": "your-served-model",
+  "url": "/v1/chat/completions",
+  "timeout": 120
+}

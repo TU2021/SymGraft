@@ -1,0 +1,23 @@
+{
+  "inference": {
+    "max_outer_rounds": 40,
+    "max_responses_per_round": 25,
+    "max_proposed_components": 4,
+    "screening_capacity": 24,
+    "max_profiled_families_per_round": 6,
+    "max_selected_instances_per_family": 2,
+    "stagnation_rounds": 3,
+    "relative_mse_threshold": 0.01
+  },
+  "rl_qwen35_9b": {
+    "training_tasks": 892,
+    "tasks_per_rollout_batch": 16,
+    "trajectories_per_task": 8,
+    "learning_rate": 0.000001,
+    "policy_clip_coefficient": 0.2,
+    "sampling_temperature": 1.0,
+    "kl_coefficient": 0,
+    "max_response_tokens": 16384,
+    "max_context_tokens": 32768
+  }
+}

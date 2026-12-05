@@ -1,0 +1,39 @@
+defaults:
+  - grpo_27b
+  - _self_
+data:
+  train_files: ${oc.env:S1_SR_ROOT}/data/processed/stage1/train.parquet
+  val_files: ${oc.env:S1_SR_ROOT}/data/processed/stage1/dev.parquet
+  max_response_length: 258048
+  val_batch_size: 8
+actor_rollout_ref:
+  model:
+    enable_activation_offload: false
+    use_fused_kernels: true
+    fused_kernel_options:
+      impl_backend: torch
+  rollout:
+    top_k: 20
+    tensor_model_parallel_size: 8
+    gpu_memory_utilization: 0.65
+    max_model_len: 262144
+    calculate_log_probs: true
+    disable_log_stats: false
+    enforce_eager: false
+    max_num_seqs: 16
+    multi_turn:
+      max_assistant_turns: 20
+      max_parallel_calls: 64
+      max_tool_response_length: 1048576
+    val_kwargs:
+      n: 1
+      do_sample: true
+      temperature: 0.7
+      top_p: 0.8
+      top_k: 20
+trainer:
+  experiment_name: qwen38-27b-stage1-turns20
+  total_training_steps: 50
+  save_freq: 25
+  test_freq: 25
+  val_before_train: true

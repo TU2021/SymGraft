@@ -1,0 +1,25 @@
+defaults:
+  - grpo_qwen35_9b_full
+  - _self_
+
+# A separate comparison configuration; the failed run and its checkpoints stay untouched.
+data:
+  max_response_length: 10240
+
+actor_rollout_ref:
+  model:
+    # Qwen3.5-9B MRoPE fails in the remove-padding actor path (4 vs sequence axis).
+    use_remove_padding: false
+  actor:
+    use_dynamic_bsz: true
+  rollout:
+    max_model_len: 16384
+    log_prob_use_dynamic_bsz: true
+    multi_turn:
+      max_tool_response_length: 256
+      tool_config_path: ${oc.env:S1_SR_ROOT}/configs/tools_compact.yaml
+  ref:
+    log_prob_use_dynamic_bsz: true
+
+trainer:
+  experiment_name: qwen35-9b-full-32x8-turns20-srscientist-memory

@@ -1,0 +1,36 @@
+defaults:
+  - grpo_stage1
+  - _self_
+
+# One-node full-parameter GRPO; first-stage reward and 20-turn tool loop unchanged.
+data:
+  train_batch_size: 32
+
+actor_rollout_ref:
+  model:
+    path: ${oc.env:S1_SR_ROOT}/models/Qwen3.5-9B
+    lora_rank: 0
+    lora_alpha: 16
+    lora:
+      rank: 0
+  actor:
+    ppo_mini_batch_size: 32
+    fsdp_config:
+      fsdp_size: 8
+      param_offload: true
+      optimizer_offload: true
+  rollout:
+    n: 8
+    tensor_model_parallel_size: 8
+    gpu_memory_utilization: 0.50
+    max_num_seqs: 16
+
+trainer:
+  experiment_name: qwen35-9b-full-32x8-turns20
+  nnodes: 1
+  n_gpus_per_node: 8
+  total_training_steps: 50
+  save_freq: 10
+  test_freq: 5
+  val_before_train: true
+  max_actor_ckpt_to_keep: 2
